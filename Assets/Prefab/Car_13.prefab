@@ -127,7 +127,6 @@ GameObject:
   - component: {fileID: 4419342063712317575}
   - component: {fileID: 4720790094090145483}
   - component: {fileID: 8789362153485822797}
-  - component: {fileID: 4101550221172140642}
   m_Layer: 0
   m_Name: Car_13
   m_TagString: Untagged
@@ -260,18 +259,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.31092, y: 1.2181864, z: 4.3317375}
   m_Center: {x: 0, y: 0.754063, z: 0.1425153}
---- !u!114 &4101550221172140642
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2761925109872333138}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce61c0cfa16e8eb4c93edfbbe4985072, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Obstacles
 --- !u!1 &4172425107046372239
 GameObject:
   m_ObjectHideFlags: 0

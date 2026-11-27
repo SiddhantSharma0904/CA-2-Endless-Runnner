@@ -350,9 +350,7 @@ GameObject:
   - component: {fileID: 5138972941442063231}
   - component: {fileID: 8142111464227902682}
   - component: {fileID: 6276435086336352272}
-  - component: {fileID: 820173538904110541}
   - component: {fileID: 6464214021090001507}
-  - component: {fileID: 1443598928868223722}
   m_Layer: 0
   m_Name: Car_06
   m_TagString: Untagged
@@ -441,28 +439,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &820173538904110541
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5483867042476966341}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 9001293460107514281, guid: a33ce5f236905db4e975e1283aafc172, type: 3}
 --- !u!65 &6464214021090001507
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -484,18 +460,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 2.5312207, y: 1.496758, z: 3.6914406}
   m_Center: {x: -0.00012207031, y: 0.98273885, z: 0.023587644}
---- !u!114 &1443598928868223722
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5483867042476966341}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ce61c0cfa16e8eb4c93edfbbe4985072, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Obstacles
 --- !u!1 &6104094657496888358
 GameObject:
   m_ObjectHideFlags: 0

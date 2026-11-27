@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class BaseManager : MonoBehaviour
 {
@@ -12,9 +13,8 @@ public class BaseManager : MonoBehaviour
         baseGeneration.gameObject.SetActive(true);
     }
 
-
-    private void Update()
+    public void Update()
     {
-
+        
     }
 }

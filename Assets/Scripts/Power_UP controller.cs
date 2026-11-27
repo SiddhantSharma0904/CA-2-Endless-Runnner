@@ -1,5 +1,10 @@
 using UnityEngine;
 using System.Collections;
+
+/// <summary>
+/// Handles active power-ups for the player.
+/// Attach this to your Player GameObject.
+/// </summary>
 public class PlayerPowerUpController : MonoBehaviour
 {
     private bool isSpeedBoostActive;
@@ -7,16 +12,21 @@ public class PlayerPowerUpController : MonoBehaviour
     private bool isCoinMagnetActive;
     public Movement playerMovement; // Reference to the player's movement script
     public GameObject MagnetRange; // Reference to the magnet range GameObject
+    private float originalSpeed;
+    private float originalSideSpeed; // Store original side speed if needed
+    private float boostedSideSpeed; // Example boosted side speed
+    private float boostedSpeed; // Example boosted speed
     public GameObject shieldVisual; // Reference to shield visual GameObject
-    public ParticleSystem coinMagnetVisual;
-    public float currentspeed;
-    public float boostedSpeed;
+    //public ParticleSystem coinMagnetVisual;
 
     private void Start()
     {
         MagnetRange.SetActive(false); // Ensure magnet range is off at start
         shieldVisual.SetActive(false); // Ensure shield visual is off at start
-        currentspeed = playerMovement.speed;
+        originalSpeed = playerMovement.speed;
+        originalSideSpeed = playerMovement.sideSpeed; // Store original side speed if needed
+        boostedSpeed = originalSpeed * 1.5f; // Example: double the speed for speed boost
+        boostedSideSpeed = originalSideSpeed * 1.25f; // Example: 50% increase in side speed for speed boost
     }
 
     /// <summary>
@@ -36,8 +46,11 @@ public class PlayerPowerUpController : MonoBehaviour
         switch (type)
         {
             case PowerUpType.SpeedBoost:
+                originalSpeed = playerMovement.speed;
+                originalSideSpeed = playerMovement.sideSpeed;
                 isSpeedBoostActive = true;
-                boostedSpeed = currentspeed += 10f;
+                playerMovement.speed = boostedSpeed;
+                playerMovement.sideSpeed = boostedSideSpeed; // Apply boosted side speed
                 break;
 
             case PowerUpType.Shield:
@@ -48,7 +61,7 @@ public class PlayerPowerUpController : MonoBehaviour
             case PowerUpType.CoinMagnet:
                 isCoinMagnetActive = true;
                 MagnetRange.SetActive(true); // Enable magnet range
-                coinMagnetVisual.Play(); // Play magnet visual/effect here
+                //coinMagnetVisual.Play(); // Play magnet visual/effect here
                 break;
         }
 
@@ -59,6 +72,8 @@ public class PlayerPowerUpController : MonoBehaviour
         {
             case PowerUpType.SpeedBoost:
                 isSpeedBoostActive = false;
+                playerMovement.speed = originalSpeed;
+                playerMovement.sideSpeed = originalSideSpeed;
                 break;
 
             case PowerUpType.Shield:
@@ -69,7 +84,7 @@ public class PlayerPowerUpController : MonoBehaviour
             case PowerUpType.CoinMagnet:
                 isCoinMagnetActive = false;
                 MagnetRange.SetActive(false); // Disable magnet range
-                coinMagnetVisual.Stop(); // Stop magnet visual/effect here
+                //coinMagnetVisual.Stop(); // Stop magnet visual/effect here
                 break;
         }
     }
