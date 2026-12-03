@@ -1465,6 +1465,10 @@ PrefabInstance:
       propertyPath: speed
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 1083909269830945303, guid: 82a452bcbc30a434ab5aa79f576782e2, type: 3}
+      propertyPath: m_TagString
+      value: Obstacle
+      objectReference: {fileID: 0}
     - target: {fileID: 1705961751583440059, guid: 82a452bcbc30a434ab5aa79f576782e2, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -1572,6 +1576,10 @@ PrefabInstance:
     - target: {fileID: 8663207319441790262, guid: 82a452bcbc30a434ab5aa79f576782e2, type: 3}
       propertyPath: speed
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8892037503246902618, guid: 82a452bcbc30a434ab5aa79f576782e2, type: 3}
+      propertyPath: m_TagString
+      value: Obstacle
       objectReference: {fileID: 0}
     - target: {fileID: 9065577218361626639, guid: 82a452bcbc30a434ab5aa79f576782e2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1750,6 +1758,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3865792199204156808, guid: e2fe62918f2ac88498e818ffe25c9c33, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8050843307323837229}
+    - targetCorrespondingSourceObject: {fileID: 3865792199204156808, guid: e2fe62918f2ac88498e818ffe25c9c33, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8050843307323837232}
   m_SourcePrefab: {fileID: 100100000, guid: e2fe62918f2ac88498e818ffe25c9c33, type: 3}
 --- !u!4 &8050843307323837225 stripped
 Transform:
@@ -1783,6 +1794,20 @@ MonoBehaviour:
   playerMovement: {fileID: 8050843307323837226}
   MagnetRange: {fileID: 166163207}
   shieldVisual: {fileID: 604287000}
+--- !u!114 &8050843307323837232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1657670801}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ff7792db69e56c4a88e487280191979, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Player
+  maxHealth: 10
+  currentHealth: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

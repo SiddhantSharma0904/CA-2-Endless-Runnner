@@ -8,6 +8,7 @@ public class Car_NPC : MonoBehaviour
     {
         if (other.tag == "Player")
             gameObject.SetActive(false);
+
     }
 
     public void Update()

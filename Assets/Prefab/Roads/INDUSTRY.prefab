@@ -5701,6 +5701,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Car_06
       objectReference: {fileID: 0}
+    - target: {fileID: 5483867042476966341, guid: 537512d5eec45894d83ad8fed79a0e75, type: 3}
+      propertyPath: m_TagString
+      value: Obstacle
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 0}
     - {fileID: 1443598928868223722, guid: 537512d5eec45894d83ad8fed79a0e75, type: 3}
@@ -5811,6 +5815,10 @@ PrefabInstance:
     - target: {fileID: 2761925109872333138, guid: f15ae7f0f72ef244bb601e281393ccd5, type: 3}
       propertyPath: m_Name
       value: Car_13
+      objectReference: {fileID: 0}
+    - target: {fileID: 2761925109872333138, guid: f15ae7f0f72ef244bb601e281393ccd5, type: 3}
+      propertyPath: m_TagString
+      value: Obstacle
       objectReference: {fileID: 0}
     - target: {fileID: 3251463611920174056, guid: f15ae7f0f72ef244bb601e281393ccd5, type: 3}
       propertyPath: m_LocalScale.z
@@ -6010,6 +6018,10 @@ PrefabInstance:
     - target: {fileID: 5483867042476966341, guid: 537512d5eec45894d83ad8fed79a0e75, type: 3}
       propertyPath: m_Name
       value: Car_06 (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5483867042476966341, guid: 537512d5eec45894d83ad8fed79a0e75, type: 3}
+      propertyPath: m_TagString
+      value: Obstacle
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 820173538904110541, guid: 537512d5eec45894d83ad8fed79a0e75, type: 3}

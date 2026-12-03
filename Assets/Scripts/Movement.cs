@@ -24,7 +24,7 @@ public class Movement : MonoBehaviour
 
     public void MoveLeft()
     {
-        if(currentLane > 0)
+        if (currentLane > 0)
         {
             currentLane--;
         }
@@ -32,7 +32,7 @@ public class Movement : MonoBehaviour
 
     public void MoveRight()
     {
-        if(currentLane < 2)
+        if (currentLane < 2)
         {
             currentLane++;
         }
@@ -44,4 +44,5 @@ public class Movement : MonoBehaviour
         float newX = Mathf.MoveTowards(transform.position.x, targetX, sideSpeed * Time.deltaTime);
         transform.position = new Vector3(newX, transform.position.y, transform.position.z);
     }
+
 }

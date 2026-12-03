@@ -466,7 +466,7 @@ GameObject:
   - component: {fileID: 5738654004662380096}
   m_Layer: 0
   m_Name: Car_13
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1346,7 +1346,7 @@ GameObject:
   - component: {fileID: 1364144317070711306}
   m_Layer: 0
   m_Name: Car_06
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -6285,7 +6285,7 @@ GameObject:
   - component: {fileID: 9014475330584707694}
   m_Layer: 0
   m_Name: Car_16
-  m_TagString: Untagged
+  m_TagString: Obstacle
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
