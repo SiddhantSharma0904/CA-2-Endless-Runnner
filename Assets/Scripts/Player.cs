@@ -23,12 +23,14 @@ public class PlayerHealth : MonoBehaviour
     {
         if (other.CompareTag("Obstacle"))
         {
+            other.gameObject.SetActive(false);
             TakeDamage();
         }
     }
 
     void TakeDamage()
     {
+        if (this.GetComponent<PlayerPowerUpController>().isShieldActive) return;
         currentHealth--;
 
         Debug.Log("Health: " + currentHealth);

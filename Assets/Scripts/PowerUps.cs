@@ -8,7 +8,8 @@ public enum PowerUpType
 {
     SpeedBoost,
     Shield,
-    CoinMagnet
+    CoinMagnet,
+    XCoins
 }
 
 /// <summary>

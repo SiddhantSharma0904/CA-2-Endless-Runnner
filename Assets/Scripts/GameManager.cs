@@ -6,16 +6,18 @@ using Unity.VisualScripting;
 public class GameManager : MonoBehaviour
 {
     public static GameManager instance;
+    public Movement playerMovement;
     public List<GameObject> baseList = new List<GameObject>();
     public Transform nextBasePosition;
     public GameObject basePrefab;
     public Transform baseParent;
     public List<GameObject> basePrefabList = new List<GameObject>();
     public int baseToRemoveCount = 0;
-    public int CollectablesCount = 0;
+    public int CollectablesCount;
 
     public Transform basePoolParent;
     public List<GameObject> basePool = new List<GameObject>();
+    public int coinMultiplier = 1;
 
 
     private void Start()
@@ -51,5 +53,9 @@ public class GameManager : MonoBehaviour
                 basePool.Add(newbase);
             }
         }
+    }
+    private void DoubleCoins()
+    {
+
     }
 }

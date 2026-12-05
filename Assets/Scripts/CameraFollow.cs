@@ -23,7 +23,9 @@ public class CameraFollow : MonoBehaviour
         if (target == null) return;
 
         float desiredZposition = target.position.z - offsetZ;
-        Vector3 targetPosition = new Vector3(fixedXPosition, fixedYPosition, desiredZposition);
+        float desiredXposition = target.position.x;
+
+        Vector3 targetPosition = new Vector3(desiredXposition, fixedYPosition, desiredZposition);
 
         if (useSmoothing)
             transform.position = Vector3.Lerp(transform.position, targetPosition, smoothSpeed * Time.deltaTime);

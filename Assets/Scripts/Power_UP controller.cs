@@ -25,8 +25,8 @@ public class PlayerPowerUpController : MonoBehaviour
         shieldVisual.SetActive(false); // Ensure shield visual is off at start
         originalSpeed = playerMovement.speed;
         originalSideSpeed = playerMovement.sideSpeed; // Store original side speed if needed
-        boostedSpeed = originalSpeed * 1.5f; // Example: double the speed for speed boost
-        boostedSideSpeed = originalSideSpeed * 1.25f; // Example: 50% increase in side speed for speed boost
+        boostedSpeed = originalSpeed * 2f; // Example: double the speed for speed boost
+        boostedSideSpeed = originalSideSpeed * 2f; // Example: 50% increase in side speed for speed boost
     }
 
     /// <summary>
@@ -63,6 +63,10 @@ public class PlayerPowerUpController : MonoBehaviour
                 MagnetRange.SetActive(true); // Enable magnet range
                 //coinMagnetVisual.Play(); // Play magnet visual/effect here
                 break;
+
+            case PowerUpType.XCoins:
+                GameManager.instance.coinMultiplier = 2;
+                break;
         }
 
         yield return new WaitForSeconds(duration);
@@ -85,6 +89,10 @@ public class PlayerPowerUpController : MonoBehaviour
                 isCoinMagnetActive = false;
                 MagnetRange.SetActive(false); // Disable magnet range
                 //coinMagnetVisual.Stop(); // Stop magnet visual/effect here
+                break;
+
+            case PowerUpType.XCoins:
+                GameManager.instance.coinMultiplier = 1;
                 break;
         }
     }

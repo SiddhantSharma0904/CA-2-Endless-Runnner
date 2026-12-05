@@ -4,12 +4,7 @@ using UnityEngine;
 public class Car_NPC : MonoBehaviour
 {
     public float speed;
-    private void OnTriggerEnter(Collider other)
-    {
-        if (other.tag == "Player")
-            gameObject.SetActive(false);
-
-    }
+    public ParticleSystem explosion;
 
     public void Update()
     {

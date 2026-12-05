@@ -6,6 +6,7 @@ TagManager:
   tags:
   - FxTemporaire
   - Obstacle
+  - MagnetRange
   layers:
   - Default
   - TransparentFX

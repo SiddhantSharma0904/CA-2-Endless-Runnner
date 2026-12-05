@@ -97,7 +97,7 @@ Material:
     m_Colors:
     - _Color: {r: 0, g: 0.46740404, b: 2.670157, a: 0}
     - _Color_1: {r: 2.811218, g: 0, b: 2.9960785, a: 0}
-    - _Color_A: {r: 0, g: 0, b: 0, a: 0}
+    - _Color_A: {r: 0, g: 23.99845, b: 168.55154, a: 0}
     - _Color_B: {r: 0, g: 1.3401579, b: 8.991719, a: 0}
     - _Distort_Tile_XY: {r: 20, g: 20, b: 0, a: 0}
     - _Distortion_X_Y: {r: 0, g: 0, b: 0, a: 0}

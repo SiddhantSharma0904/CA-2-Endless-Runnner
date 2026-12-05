@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 686007070585049880}
   - component: {fileID: 8124819467125124920}
   - component: {fileID: 4210972035641597060}
+  - component: {fileID: 5852163416104655008}
   m_Layer: 0
   m_Name: Gear
   m_TagString: Untagged
@@ -125,3 +126,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c7fb0b3a49487534b969d69b6f5aa165, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Collectables
+--- !u!95 &5852163416104655008
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5943383449888516740}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: efad93874fd8ce044b6a0f0fea1d994c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
