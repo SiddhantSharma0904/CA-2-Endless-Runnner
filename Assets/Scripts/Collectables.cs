@@ -8,6 +8,7 @@ public class Collectables : MonoBehaviour
     bool isMoved;
     [SerializeField] bool isPowerUp;
 
+
     private void OnEnable()
     {
         if(isMoved)
