@@ -65,7 +65,7 @@ public class PlayerPowerUpController : MonoBehaviour
                 break;
 
             case PowerUpType.XCoins:
-                GameManager.instance.coinMultiplier = 2;
+                CoinCounter.Instance.coinMultiplier = 2;
                 break;
         }
 
@@ -92,7 +92,7 @@ public class PlayerPowerUpController : MonoBehaviour
                 break;
 
             case PowerUpType.XCoins:
-                GameManager.instance.coinMultiplier = 1;
+                CoinCounter.Instance.coinMultiplier = 1;
                 break;
         }
     }

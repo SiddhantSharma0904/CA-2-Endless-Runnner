@@ -1,15 +1,22 @@
 using Unity.Hierarchy;
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Car_NPC : MonoBehaviour
 {
     public float speed;
-    public ParticleSystem explosion;
 
     public void Update()
     {
         transform.Translate(speed * Time.deltaTime * Vector3.forward);
     }
 
-
+    private void OnTriggerEnter(Collider other)
+    {
+        if(other.CompareTag("Player"))
+        {
+            this.gameObject.SetActive(false);
+            GameManager.instance.explosionVFX.Play();
+        }
+    }
 }

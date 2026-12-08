@@ -7,6 +7,7 @@ public class Collectables : MonoBehaviour
     Vector3 initPos;
     bool isMoved;
     [SerializeField] bool isPowerUp;
+    private int coinvalue = 1;
 
 
     private void OnEnable()
@@ -39,7 +40,7 @@ public class Collectables : MonoBehaviour
     {
         if (other.tag == "Player")
         {
-            GameManager.instance.CollectablesCount += (1 * GameManager.instance.coinMultiplier);
+            Collect();
             this.gameObject.SetActive(false);
         }
         else if(other.tag == "MagnetRange" && !isPowerUp)
@@ -48,5 +49,11 @@ public class Collectables : MonoBehaviour
             isMoved = true;
             isMagnetised = true;
         }
+    }
+
+    private void Collect()
+    {
+        if (CoinCounter.Instance != null)
+            CoinCounter.Instance.AddCoin(coinvalue);
     }
 }

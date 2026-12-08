@@ -13,11 +13,9 @@ public class GameManager : MonoBehaviour
     public Transform baseParent;
     public List<GameObject> basePrefabList = new List<GameObject>();
     public int baseToRemoveCount = 0;
-    public int CollectablesCount;
-
     public Transform basePoolParent;
     public List<GameObject> basePool = new List<GameObject>();
-    public int coinMultiplier = 1;
+    public ParticleSystem explosionVFX;
 
 
     private void Start()
@@ -53,9 +51,5 @@ public class GameManager : MonoBehaviour
                 basePool.Add(newbase);
             }
         }
-    }
-    private void DoubleCoins()
-    {
-
     }
 }
