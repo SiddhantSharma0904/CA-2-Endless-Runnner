@@ -10,6 +10,7 @@ public class Movement : MonoBehaviour
     private float verticalVelocity = 0f;
     private float startX;
     private float groundY;
+
     void Start()
     {
         groundY = transform.position.y;
