@@ -16,6 +16,7 @@ public class GameManager : MonoBehaviour
     public Transform basePoolParent;
     public List<GameObject> basePool = new List<GameObject>();
     public ParticleSystem explosionVFX;
+    public bool isPaused;
 
 
     private void Start()
