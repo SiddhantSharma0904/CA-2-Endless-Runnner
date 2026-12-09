@@ -22,7 +22,7 @@ public class Car_NPC : MonoBehaviour
             this.gameObject.SetActive(false);
             GameManager.instance.explosionVFX.Play();
 
-            audio = other.GetComponent<AudioManager>();
+            AudioManager.Instance.PlayCollisionSound();
 
             
         }

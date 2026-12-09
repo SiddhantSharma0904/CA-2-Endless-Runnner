@@ -774,10 +774,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
   audioSource: {fileID: 409326147}
   audioMixer: {fileID: 24100000, guid: 64bc212cbdb849842856e3e1b47d06b6, type: 2}
-  buttonClickSound: {fileID: 0}
   CoinCollectSound: {fileID: 8300000, guid: 15b851910acf2174fbe7deb5966f8c2c, type: 3}
-  PowerupCollectSound: {fileID: 0}
-  GameOverSound: {fileID: 0}
+  CollisionSound: {fileID: 8300000, guid: b0e2088f9698c3c47afff5bf38d22694, type: 3}
 --- !u!4 &409326146
 Transform:
   m_ObjectHideFlags: 0
@@ -3620,8 +3618,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: caba7014b1b3d4a4ea57dd81a6bd5426, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  current_health: 5
-  max_health: 5
+  current_health: 1
+  max_health: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

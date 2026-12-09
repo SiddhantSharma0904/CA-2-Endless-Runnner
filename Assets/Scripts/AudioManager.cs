@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.Audio;
 
@@ -6,10 +7,11 @@ public class AudioManager : MonoBehaviour
     public static AudioManager Instance;
     public AudioSource audioSource;
     public AudioMixer audioMixer;
-    [SerializeField] AudioClip buttonClickSound;
+    AudioClip buttonClickSound;
     [SerializeField] AudioClip CoinCollectSound;
-    [SerializeField] AudioClip PowerupCollectSound;
-    [SerializeField] AudioClip GameOverSound;
+    AudioClip PowerupCollectSound;
+    AudioClip GameOverSound;
+    [SerializeField] AudioClip CollisionSound;
 
     private void Awake()
     {
@@ -60,6 +62,15 @@ public class AudioManager : MonoBehaviour
             audioSource.PlayOneShot(GameOverSound, 0.3f);
         else
             Debug.LogError("Game Over Audio is missing");
+    }
+
+    public void PlayCollisionSound()
+    {
+        if (CollisionSound != null)
+            audioSource.PlayOneShot(CollisionSound, 1f);
+        else
+            Debug.LogError("Collision Audio is missing");
+
     }
 }
 
