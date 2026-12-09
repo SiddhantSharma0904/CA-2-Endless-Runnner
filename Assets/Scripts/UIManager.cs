@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.Rendering.Universal;
 using UnityEngine.UI;
 
 public class UIManager : MonoBehaviour
@@ -11,6 +12,7 @@ public class UIManager : MonoBehaviour
     public Sprite unmuteSprite;
     public GameObject pauseMenu;
     public bool isMute = false;
+    public bool isSettingClicked = false;
 
     private void Awake()
     {
