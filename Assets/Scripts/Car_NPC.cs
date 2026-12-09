@@ -6,6 +6,7 @@ public class Car_NPC : MonoBehaviour
 {
     public float speed;
     private PlayerHealth health;
+    public AudioManager audio;
 
     public void Update()
     {
@@ -16,9 +17,14 @@ public class Car_NPC : MonoBehaviour
     {
         if(other.CompareTag("Player"))
         {
+            health = other.GetComponent<PlayerHealth>();
             health.current_health -= 1;
             this.gameObject.SetActive(false);
             GameManager.instance.explosionVFX.Play();
+
+            audio = other.GetComponent<AudioManager>();
+
+            
         }
     }
 }

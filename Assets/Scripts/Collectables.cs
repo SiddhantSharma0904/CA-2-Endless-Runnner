@@ -10,6 +10,7 @@ public class Collectables : MonoBehaviour
     private int coinvalue = 1;
 
 
+
     private void OnEnable()
     {
         if(isMoved)
@@ -38,10 +39,15 @@ public class Collectables : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+
         if (other.tag == "Player")
         {
             Collect();
+            AudioManager.Instance.PlayCoinCollectSound();
             this.gameObject.SetActive(false);
+            
+            
+
         }
         else if(other.tag == "MagnetRange" && !isPowerUp)
         {
