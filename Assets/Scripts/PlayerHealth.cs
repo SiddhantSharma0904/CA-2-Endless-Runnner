@@ -6,6 +6,9 @@ public class PlayerHealth : MonoBehaviour
     public int current_health = 1;
     public int max_health = 1;
 
+    public GameObject GameOver;
+
+
     private void Start()
     {
         current_health = max_health;
@@ -16,8 +19,12 @@ public class PlayerHealth : MonoBehaviour
         if (other.tag == "Player")
             current_health--;
 
-        if (current_health == 0)
+        if (current_health <= 0)
+        {
             gameObject.SetActive(false);
+
+            GameOver.SetActive(true);
+        }
     }
 }
 
