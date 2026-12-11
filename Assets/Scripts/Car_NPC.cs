@@ -17,14 +17,23 @@ public class Car_NPC : MonoBehaviour
     {
         if(other.CompareTag("Player"))
         {
+            if(other.GetComponent<PlayerPowerUpController>().isShieldActive)
+            {
+                this.gameObject.SetActive(false);
+                GameManager.instance.explosionVFX.Play();
+                AudioManager.Instance.PlayCollisionSound();
+
+                return;
+            }
+
             health = other.GetComponent<PlayerHealth>();
             health.current_health -= 1;
             this.gameObject.SetActive(false);
             GameManager.instance.explosionVFX.Play();
 
             AudioManager.Instance.PlayCollisionSound();
-
-            
         }
+
+        
     }
 }

@@ -50,11 +50,11 @@ public class UIManager : MonoBehaviour
         pauseMenu.SetActive(false);
         Time.timeScale = 1f;
 
-        if (UIManager.instance != null)
-            DestroyImmediate(UIManager.instance.gameObject);
-
         if (GameManager.instance != null)
             DestroyImmediate(GameManager.instance.gameObject);
+
+        if (UIManager.instance != null)
+            DestroyImmediate(UIManager.instance.gameObject);
 
         UnityEngine.SceneManagement.SceneManager.LoadScene("Gameplay");
     }
@@ -63,6 +63,9 @@ public class UIManager : MonoBehaviour
         GameManager.instance.isPaused = false;
         pauseMenu.SetActive(false);
         Time.timeScale = 1f;
+
+        if (GameManager.instance != null)
+            DestroyImmediate(GameManager.instance.gameObject);
 
         if (UIManager.instance != null)
             DestroyImmediate(UIManager.instance.gameObject);

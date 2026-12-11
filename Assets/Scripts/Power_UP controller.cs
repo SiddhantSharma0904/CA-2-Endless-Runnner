@@ -55,6 +55,8 @@ public class PlayerPowerUpController : MonoBehaviour
 
             case PowerUpType.Shield:
                 isShieldActive = true;
+                if(isShieldActive == true)
+                Debug.Log("Shield Activated");
                 shieldVisual.SetActive(true); // Enable shield visual
                 break;
 
